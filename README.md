@@ -6,7 +6,9 @@ This repository holds **installers and release notes only**. The app's source is
 
 ## Download
 
-Get the latest installer from [**Releases**](https://github.com/Saif1803/vibecodegit-releases/releases/latest). Pick the `-setup.exe` (or the `.msi` if you'd rather).
+Get the latest installer from [**Releases**](https://github.com/Saif1803/vibecodegit-releases/releases/latest). Download the `-setup.exe` and run it.
+
+Installed an older version from the `.msi`? Uninstall it first in Settings → Apps, then run the `-setup.exe`. Your license and settings are kept.
 
 Requirements: Windows 10 or 11, and [Git](https://git-scm.com/download/win) 2.25 or newer.
 
